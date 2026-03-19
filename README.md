@@ -34,7 +34,3 @@ The dataset includes:
 - Found that customers with low purchase frequency are more likely to churn
 - Customers with higher spending showed better retention
 - Time gap between purchases is a major churn indicator
-
-
-FROM orders
-WHERE order_date < CURRENT_DATE - INTERVAL 6 MONTH;
